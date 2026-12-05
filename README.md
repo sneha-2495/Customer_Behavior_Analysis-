@@ -14,8 +14,6 @@ The objective is to transform raw data into meaningful insights and present acti
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn.
 - **SQL:** PostgreSQL / MySQL / SQL Server for data querying and analysis.
 - **Power BI:** Interactive dashboard development and data visualization.
-- **Gamma:** Presentation and project report creation.
-- **Excel:** Data inspection and validation (if applicable).
 
 ## Project Workflow
 
@@ -48,15 +46,12 @@ The objective is to transform raw data into meaningful insights and present acti
 - Designed dashboard pages to highlight important metrics.
 - Added filters and slicers for better data exploration.
 
-### 6. Reporting & Presentation
-- Summarized the key findings and insights.
-- Created a project report highlighting the analysis and results.
-- Prepared a presentation using Gamma to communicate the project outcomes.
 
 ## Dashboard Preview
 Add screenshots of your Power BI dashboard here.
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview] <img width="1350" height="737" alt="image" src="https://github.com/user-attachments/assets/34338e4f-8321-4f1b-aa00-f351e380b5ca" />
+
 
 ## Key Results & Insights
 - Identified important trends and patterns within the dataset.
