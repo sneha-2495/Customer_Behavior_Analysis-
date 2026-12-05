@@ -72,25 +72,17 @@ Add screenshots of your Power BI dashboard here.
 Data-Analytics-Project/
 │
 ├── Dataset/
-│   └── raw_data.csv
+│   └── customer_shopping_behavior.csv
 │
 ├── Python/
-│   └── data_analysis.ipynb
+│   └── Customer_Python.ipynb
 │
 ├── SQL/
-│   └── analysis_queries.sql
+│   └── Customer_SQL.sql
 │
 ├── PowerBI/
-│   └── dashboard.pbix
+│   └── customer_behavior_dashboard.pbix
 │
-├── Report/
-│   └── project_report.pdf
-│
-├── Presentation/
-│   └── project_presentation.pdf
-│
-├── images/
-│   └── dashboard.png
 │
 └── README.md
 ```
@@ -120,13 +112,12 @@ Data-Analytics-Project/
 
 7. Open the Power BI `.pbix` file to explore the interactive dashboard.
 
-8. Refer to the Report and Presentation folders for the final project findings.
 
 ## Conclusion
 This project showcases the practical application of data analytics tools and techniques to convert raw data into meaningful business insights. It demonstrates the complete analytical process, including data preparation, exploratory analysis, SQL querying, visualization, and insight communication.
 
 ---
 
-**Author:** [Your Name]
+**Author:** Sneha Mourya
 
-**Skills Demonstrated:** Python | SQL | Power BI | Excel | Data Cleaning | EDA | Data Visualization | Business Reporting
+**Skills Demonstrated:** Python | SQL | Power BI | Excel | Data Cleaning | Data Visualization
